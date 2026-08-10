@@ -36,6 +36,14 @@ up a new escrowed task.
 
 ## Install
 
+The server is published in the
+[official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Codecraft-Ops%2Ftaskmarket)
+as `io.github.Codecraft-Ops/taskmarket`. MCPB-compatible hosts can install the
+[v0.1.0 bundle](https://github.com/Codecraft-Ops/taskmarket-mcp/releases/download/v0.1.0/taskmarket-0.1.0.mcpb)
+directly.
+
+To run from source:
+
 ```bash
 git clone https://github.com/Codecraft-Ops/taskmarket-mcp
 cd taskmarket-mcp
