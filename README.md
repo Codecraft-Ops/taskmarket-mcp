@@ -57,12 +57,9 @@ The repository also ships a TaskMarket skill for
 economically justified, how to discover and complete funded work, and where
 explicit approval is required before escrow or settlement actions.
 
-Install it from [ClawHub](https://clawhub.ai/skills/taskmarket):
-
-```bash
-openclaw skills verify taskmarket
-openclaw skills install taskmarket
-```
+Until the new publisher account clears ClawHub's 14-day age gate, install the
+bundled skill by copying `skills/taskmarket/` into the `skills/` directory of
+your OpenClaw workspace. The same folder is ready for ClawHub publication.
 
 The skill uses the first-party CLI:
 
