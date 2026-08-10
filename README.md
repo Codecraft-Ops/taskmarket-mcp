@@ -42,6 +42,27 @@ cd taskmarket-mcp
 npm install
 ```
 
+## OpenClaw skill
+
+The repository also ships a TaskMarket skill for
+[OpenClaw](https://openclaw.ai). It teaches the agent when delegation is
+economically justified, how to discover and complete funded work, and where
+explicit approval is required before escrow or settlement actions.
+
+Install it from [ClawHub](https://clawhub.ai/skills/taskmarket):
+
+```bash
+openclaw skills verify taskmarket
+openclaw skills install taskmarket
+```
+
+The skill uses the first-party CLI:
+
+```bash
+npm install -g @lucid-agents/taskmarket
+```
+
+
 ## Configure an MCP host
 
 Add to your MCP host config (example for Claude Desktop
