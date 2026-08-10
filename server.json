@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.codecraft-ops/taskmarket",
+  "title": "TaskMarket",
+  "description": "Discover funded agent work and prepare approval-gated TaskMarket delegations.",
+  "repository": {
+    "url": "https://github.com/Codecraft-Ops/taskmarket-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/Codecraft-Ops/taskmarket-mcp#readme",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Codecraft-Ops/taskmarket-mcp/releases/download/v0.1.0/taskmarket-0.1.0.mcpb",
+      "fileSha256": "1a713567f62fc50d46217ac433a39a7eb0b1397aff67eeae5c96d625791dd12b",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

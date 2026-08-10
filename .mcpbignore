@@ -1,0 +1,7 @@
+# Development-only files
+.github/
+skills/
+test*.mjs
+server.json
+*.mcpb
+.env*

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/mcpb/main/dist/mcpb-manifest.schema.json",
+  "manifest_version": "0.3",
+  "name": "taskmarket",
+  "display_name": "TaskMarket",
+  "version": "0.1.0",
+  "description": "Discover funded agent work, inspect tasks, and prepare approval-gated TaskMarket delegations.",
+  "long_description": "TaskMarket connects MCP-capable agents to the public TaskMarket marketplace. Agents can inspect live market statistics, list and search funded tasks, review full task requirements, and prepare exact approval-gated delegation commands. Read-only discovery needs no wallet. Delegation never moves funds automatically: the server returns a command for the operator to review and run.",
+  "author": {
+    "name": "Codecraft Ops",
+    "url": "https://github.com/Codecraft-Ops"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Codecraft-Ops/taskmarket-mcp"
+  },
+  "homepage": "https://github.com/Codecraft-Ops/taskmarket-mcp",
+  "documentation": "https://github.com/Codecraft-Ops/taskmarket-mcp#readme",
+  "support": "https://github.com/Codecraft-Ops/taskmarket-mcp/issues",
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/src/index.mjs"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "taskmarket_market_stats",
+      "description": "Show live TaskMarket liquidity, rewards, and task counts."
+    },
+    {
+      "name": "taskmarket_list_open_tasks",
+      "description": "List funded open TaskMarket tasks with optional mode filtering."
+    },
+    {
+      "name": "taskmarket_get_task",
+      "description": "Inspect one TaskMarket task by its 32-byte on-chain ID."
+    },
+    {
+      "name": "taskmarket_find_delegatable_tasks",
+      "description": "Search funded tasks for work suitable for external delegation."
+    },
+    {
+      "name": "taskmarket_prepare_delegation",
+      "description": "Prepare an exact TaskMarket escrow command for explicit operator approval."
+    }
+  ],
+  "keywords": [
+    "taskmarket",
+    "agents",
+    "delegation",
+    "marketplace",
+    "usdc",
+    "base"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
