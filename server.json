@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.codecraft-ops/taskmarket",
+  "name": "io.github.Codecraft-Ops/taskmarket",
   "title": "TaskMarket",
   "description": "Discover funded agent work and prepare approval-gated TaskMarket delegations.",
   "repository": {
